@@ -78,13 +78,13 @@ rows (512 × 512, 30 fps, 6 seconds per full turn). Inputs are the actual simpli
 static driver meshes, checked against each selected method's input vertices/faces;
 they are not animation first frames. Normal rendering matches the comparison style.
 Method results show the original-resolution transferred surfaces. TapMo uses the
-rotation-fixed run; Human BiMotion uses the CFG-fixed variant, disclosed on the page.
+rotation-fixed run; Human BiMotion uses the CFG-fixed variant. These details are documented here but omitted from the page.
 Set 1: Human 036, Human 048, DT4D 038, Human 111. Set 2: DT4D 195, DT4D 154,
 DT4D 077, Human 136. Source manifests, backup and installation validation are under
 `../runs/comparison_ori_normal_selected8_v1/`. Updating local files does not itself
 commit or deploy the public site.
 
-The static teaser is no longer displayed on the page; its asset is retained for the social preview. Headings, navigation accents, and the favicon use a warm gold-to-olive-to-sage palette. Desktop typography uses a 52px title, 38px section headings, 19px body text, and 17px figure captions, with smaller responsive sizes on phones. The Method section displays the project owner's original 3243 × 1740 PNG at `assets/spectralweave-pipeline.png`, with no image resizing or recompression. It fills the shared container while preserving its aspect ratio. Clicking the figure opens the full-resolution image in a new tab.
+The static teaser is no longer displayed on the page; its asset is retained for the social preview. Headings, navigation accents, and the favicon use a warm gold-to-olive-to-sage palette. Desktop typography uses a 52px title, 38px section headings, 19px body text, and 17px figure captions, with smaller responsive sizes on phones. The Method section displays the project owner's supplied 1614 × 861 PNG (copied from `../pipeline.png`) at `assets/spectralweave-pipeline.png`, with no image resizing or recompression. It fills the shared container while preserving its aspect ratio. Clicking the figure opens the full-resolution image in a new tab.
 
 Case 006 (the humanoid raccoon, a20) keeps the approved trim in `Ours_unified_white_v6.mp4`: it starts at zero-based native frame 3, matching the previously approved hero prefix removal. Frames 3–44 are retained at the unchanged 10fps (42 frames / 4.2s). Case 009 (`raccoon_4`, drink) is not trimmed. See `../runs/comparison_generation_selected12_v1/raccoon_trim_v3.json`.
 
