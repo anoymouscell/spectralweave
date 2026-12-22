@@ -4,13 +4,13 @@
 
 Kendong Liu, Yuxin Yao, Junhui Hou · City University of Hong Kong · ICLR 2027
 
-[Project page](https://anoymouscell.github.io/spectralweave/) · [Paper](https://openreview.net/pdf?id=eyBA3tXjI0) · [OpenReview](https://openreview.net/forum?id=eyBA3tXjI0) · Code coming soon
+[Project page](https://anoymouscell.github.io/spectralweave/) · [Paper](https://openreview.net/pdf?id=eyBA3tXjI0) · [OpenReview](https://openreview.net/forum?id=eyBA3tXjI0) · [BibTeX](spectralweave.bib) · Code coming soon
 
 ## Page structure
 
-- `index.html`: paper title, four-case video carousel, original abstract, supplied pipeline figure, and release sections.
+- `index.html`: paper title, four-case video carousel, original abstract, supplied pipeline figure, comparisons, and BibTeX citation.
 - `styles.css`: responsive layout, typography, and color palette.
-- `script.js`: case navigation and video playback management.
+- `script.js`: case navigation, video playback, and citation copying.
 - `comparisons-data.js`: method names and all comparison media paths, organized by setting, set, and example.
 - `comparisons.js`: comparison tables, independent set tabs, and media loading/playback.
 - `assets/`: the supplied paper teaser and spectral icon.
@@ -19,7 +19,7 @@ Kendong Liu, Yuxin Yao, Junhui Hou · City University of Hong Kong · ICLR 2027
 
 The page uses static HTML, CSS, and JavaScript. No build step or remote runtime dependency is required. For local preview, run `python -m http.server 8765` from this directory.
 
-The header, opening video, abstract, method, comparisons, and resources share one centered `.container`: a maximum width of 1280px, with 24px side margins (18px on small screens). Adjust `--content-width` and `--page-gutter` in `styles.css` to change the shared layout. Comparison media align with the container edges; gaps appear only between columns. Tables scroll horizontally on smaller screens. The page applies no CSS zoom. Browser page zoom (such as 75% in the browser menu) is controlled by the browser, not the website; the page cannot force that setting on refresh. In Chrome, set the site's zoom in the browser menu to save it for subsequent visits and refreshes. See [Chrome's zoom settings](https://support.google.com/chrome/answer/96810?co=GENIE.Platform%3DDesktop&hl=en).
+The header, opening video, abstract, method, and comparisons share one centered `.container`: a maximum width of 1280px, with 24px side margins (18px on small screens). Adjust `--content-width` and `--page-gutter` in `styles.css` to change the shared layout. Comparison media align with the container edges; gaps appear only between columns. Tables scroll horizontally on smaller screens. The page applies no CSS zoom. Browser page zoom (such as 75% in the browser menu) is controlled by the browser, not the website; the page cannot force that setting on refresh. In Chrome, set the site's zoom in the browser menu to save it for subsequent visits and refreshes. See [Chrome's zoom settings](https://support.google.com/chrome/answer/96810?co=GENIE.Platform%3DDesktop&hl=en).
 
 ## Adding materials
 

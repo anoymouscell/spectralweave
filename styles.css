@@ -222,8 +222,6 @@ a.resource-pill:hover, a.resource-pill:focus-visible { background: var(--accent-
   .comparison-scroll-hint { display: block; }
   .comparison-table th { font-size: 16px; }
 }
-.resources-section { text-align: center; padding-top: 20px; padding-bottom: 58px; }
-.resources-section p { color: #646464; }
 .citation { max-width: 960px; margin-bottom: 56px; }
 .citation-box { background: #fafbf7; border: 1px solid #dfe5d2; border-radius: 12px; }
 .citation-actions { display: flex; align-items: center; justify-content: flex-end; gap: 18px; padding: 10px 16px; border-bottom: 1px solid #dfe5d2; font-size: 14px; font-weight: 600; }
@@ -295,7 +293,6 @@ a.resource-pill:hover, a.resource-pill:focus-visible { background: var(--accent-
   .section-letter { width: 37px; height: 37px; font-size: 18px; border-radius: 8px; }
   .comparison-section + .comparison-section { margin-top: 38px; padding-top: 32px; }
   .comparison-tab { min-width: 75px; font-size: 17px; }
-  .resources-section { padding-top: 15px; padding-bottom: 40px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
