@@ -224,6 +224,13 @@ a.resource-pill:hover, a.resource-pill:focus-visible { background: var(--accent-
 }
 .resources-section { text-align: center; padding-top: 20px; padding-bottom: 58px; }
 .resources-section p { color: #646464; }
+.citation { max-width: 960px; margin-bottom: 56px; }
+.citation-box { background: #fafbf7; border: 1px solid #dfe5d2; border-radius: 12px; }
+.citation-actions { display: flex; align-items: center; justify-content: flex-end; gap: 18px; padding: 10px 16px; border-bottom: 1px solid #dfe5d2; font-size: 14px; font-weight: 600; }
+.citation-actions button { color: #fff; background: var(--accent); border: 0; border-radius: 7px; min-width: 112px; padding: 8px 12px; }
+.citation-actions button:hover { background: #435938; }
+.citation pre { margin: 0; padding: clamp(14px, 3vw, 24px); font: clamp(13px, 3.5vw, 15px)/1.7 ui-monospace, Consolas, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
+.citation code { font: inherit; }
 .site-footer { border-top: 1px solid #e8edde; background: #fafbf7; padding: 22px 0; color: #777; font-size: 14px; }
 .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
 .footer-top { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; text-decoration: none; font-weight: 600; white-space: nowrap; }
@@ -301,6 +308,8 @@ a.resource-pill:hover, a.resource-pill:focus-visible { background: var(--accent-
   .ours-heading span { background: none; color: CanvasText; }
 }
 @media print {
+  .citation-actions { display: none; }
+  .citation { break-inside: avoid; }
   h1, h2, h3, .inline-accent, .case-label, .comparison-title-text, .section-letter { background: none; color: #383838; -webkit-text-fill-color: #383838; }
   .publication-links, .skip-link, dialog, .case-arrow, .case-navigation, .paper-nav, .figure-full-size, .footer-top { display: none; }
   .paper-header { padding-top: 0; }

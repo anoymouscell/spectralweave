@@ -155,3 +155,21 @@ if (showcase) {
   prepareVideo(current);
   playCurrent();
 }
+
+const copyBibtex = document.getElementById('copy-bibtex');
+const bibtexEntry = document.getElementById('bibtex-entry');
+if (copyBibtex && bibtexEntry && navigator.clipboard?.writeText) {
+  let resetLabel;
+  copyBibtex.hidden = false;
+  copyBibtex.addEventListener('click', async () => {
+    clearTimeout(resetLabel);
+    try {
+      await navigator.clipboard.writeText(bibtexEntry.textContent);
+      copyBibtex.textContent = 'Copied!';
+    } catch {
+      window.getSelection().selectAllChildren(bibtexEntry);
+      copyBibtex.textContent = 'Copy manually';
+    }
+    resetLabel = setTimeout(() => { copyBibtex.textContent = 'Copy BibTeX'; }, 2500);
+  });
+}
