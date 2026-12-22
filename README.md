@@ -1,6 +1,10 @@
 # SpectralWeave
 
-Anonymous project page: https://anoymouscell.github.io/spectralweave/
+**SpectralWeave: A shared spectral framework for Native 4D Mesh Generation**
+
+Kendong Liu, Yuxin Yao, Junhui Hou · City University of Hong Kong · ICLR 2027
+
+[Project page](https://anoymouscell.github.io/spectralweave/) · [Paper](https://openreview.net/pdf?id=eyBA3tXjI0) · [OpenReview](https://openreview.net/forum?id=eyBA3tXjI0) · Code coming soon
 
 ## Page structure
 
@@ -90,9 +94,9 @@ Case 006 (the humanoid raccoon, a20) keeps the approved trim in `Ours_unified_wh
 
 Case 001 (Sun Wukong, Comparison A / Set 1 / row 1) now restores the same previously approved start at native frame 3 using `Ours_unified_white_trim3_v7.mp4`. Native frames 0–2 are removed; frames 3–44 play once at 10fps (42 frames / 4.2s). Camera, scale, white background, and the remaining poses are unchanged from the unified v6 render. The original v6 video is retained. See `../runs/comparison_generation_selected12_v1/unified_white_v6/case001_trim3_v7_validation.json` for source/output hashes and full-frame validation.
 
-## Anonymous publishing
+## Publishing
 
-Keep the author byline anonymous. Use the following repository-local identity before committing:
+Use the following repository-local identity before committing.
 
 ```sh
 git config user.name anoymouscell
